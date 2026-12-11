@@ -16,6 +16,10 @@ export default function Home() {
       <Button variant="outline"> Search for newest adds</Button>
     </div>
     
+<<<<<<< Updated upstream
+=======
+    
+>>>>>>> Stashed changes
     <p className="text-sm text-muted-foreground">
     All rights reserved </p>
 
